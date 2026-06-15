@@ -1,0 +1,37 @@
+/* Write your code here. */
+.container-card {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff33;
+  border: 1px solid #ffffff30;
+  border-radius: 20px;
+  padding: 40px;
+}
+.description-card {
+  text-align: center;
+  margin-right: 40px;
+}
+.result-heading {
+  color: white;
+  font-size: 56px;
+}
+.scoreTitle {
+  color: white;
+  font-weight: 500;
+  font-size: 36px;
+  margin: 0;
+}
+.result-score {
+  color: #6a59ff;
+  font-weight: 700;
+  font-size: 40px;
+  margin: 0;
+}
+.play-btn {
+  background-color: #ffce27;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 15px;
+  font-size: 26px;
+  margin: 10px;
+}

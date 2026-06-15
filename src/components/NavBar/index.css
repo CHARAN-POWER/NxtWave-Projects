@@ -1,0 +1,23 @@
+/* Write your code here. */
+.nav-bar {
+  width: 100vw;
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 100px;
+  color: white;
+  background-color: #ffffff33;
+}
+.game-name-container {
+  display: flex;
+  align-items: center;
+}
+.score-container {
+  width: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.score{
+  font-weight: 500;
+
+}
